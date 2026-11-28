@@ -254,6 +254,143 @@ a { text-decoration: none; color: inherit; }
   font-size: 13px;
   color: var(--muted);
 }
+.section-kicker {
+  margin-bottom: 10px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.section-intro {
+  max-width: 620px;
+  margin: 12px auto 0;
+  color: var(--muted);
+  text-align: center;
+}
+.availability-grid,
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 36px;
+}
+.availability-card {
+  position: relative;
+  min-height: 230px;
+  padding: 32px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.availability-card:hover,
+.resource-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(26, 26, 26, 0.09);
+}
+.availability-mark {
+  position: absolute;
+  top: 14px;
+  right: 22px;
+  color: rgba(42, 92, 53, 0.1);
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 1;
+}
+.availability-status,
+.resource-label,
+.group-minimum {
+  display: inline-flex;
+  padding: 5px 10px;
+  color: var(--primary-dark);
+  background: rgba(42, 92, 53, 0.09);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.availability-card h3,
+.resource-card h3 {
+  margin: 20px 0 9px;
+  color: var(--foreground);
+  font-family: var(--font-display);
+  font-size: 25px;
+  line-height: 1.25;
+}
+.availability-card > p:last-child,
+.resource-card-copy > p:not(.resource-label) {
+  max-width: 460px;
+  color: #4b5563;
+  font-size: 15px;
+}
+.private-workshop {
+  padding: 64px 0;
+  background: var(--lavender);
+}
+.private-workshop-inner,
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+.private-workshop h2,
+.faq-heading h2 {
+  max-width: 540px;
+  color: var(--primary-dark);
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 1.2;
+}
+.private-workshop-inner > div:first-child > p:last-child {
+  max-width: 560px;
+  margin-top: 14px;
+  color: #374151;
+}
+.private-workshop-action { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.email-note { color: #4b5563; font-size: 13px; }
+.learn-and-make,
+.workshop-faq { padding: 76px 0; }
+.learn-and-make { background: #fff; }
+.resource-card {
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.resource-card > img { width: 100%; height: 230px; object-fit: cover; }
+.resource-card-copy { padding: 25px 28px 28px; }
+.resource-card h3 { margin-top: 14px; }
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--primary);
+  font-weight: 700;
+}
+.resource-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.faq-layout { grid-template-columns: 0.8fr 1.2fr; align-items: start; gap: 64px; }
+.faq-heading p:last-child { margin-top: 16px; color: var(--muted); }
+.faq-heading a { color: var(--primary); font-weight: 700; }
+.faq-list { border-top: 1px solid var(--border); }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-item summary {
+  position: relative;
+  padding: 20px 36px 20px 0;
+  color: var(--foreground);
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { position: absolute; right: 4px; content: "+"; color: var(--primary); font-size: 23px; font-weight: 400; }
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p { max-width: 620px; padding: 0 28px 20px 0; color: #4b5563; }
+.faq-item summary:focus-visible,
+.resource-link:focus-visible,
+.btn:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 
 /* ============================================
    FOOTER
@@ -347,22 +484,20 @@ a { text-decoration: none; color: inherit; }
     box-shadow: 0 4px 16px rgba(0,0,0,0.08);
   }
   .nav-links.open { display: flex; }
-  .features-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
-  .hero-actions { flex-direction: column; align-items: center; }
+  .availability-grid,
+  .resource-grid,
+  .private-workshop-inner,
+  .faq-layout { grid-template-columns: 1fr; }
+  .private-workshop-inner,
+  .faq-layout { gap: 30px; }
+  .private-workshop-action { align-items: stretch; }
+  .private-workshop-action .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; }
   .btn-lg { width: 100%; max-width: 320px; justify-content: center; }
-  .about-inner { grid-template-columns: 1fr; gap: 32px; }
-  .about-image { order: -1; }
-  .about-image img { height: 240px; }
-  .newsletter-form { flex-direction: column; align-items: stretch; }
   .footer-inner { grid-template-columns: 1fr; gap: 36px; }
   .footer-columns { grid-template-columns: 1fr 1fr; gap: 28px; }
 }
 @media (max-width: 480px) {
   .footer-columns { grid-template-columns: 1fr; }
-}
-@media (max-width: 480px) {
-  .features-grid { grid-template-columns: 1fr 1fr; }
-  .workshop-card { padding: 28px 20px; }
 }
 
 /* ============================================

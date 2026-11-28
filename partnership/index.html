@@ -15,7 +15,7 @@
   <!-- HEADER -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="logo">
+      <a href="../index.html" class="logo">
         <img src="https://i.ibb.co/5XDZTYzs/Screenshot-2026-06-14-113100.png" alt="Craft Hub logo" class="logo-img" onerror="this.style.display='none'" />
         <span class="logo-text">Craft Hub Toronto</span>
       </a>
@@ -24,7 +24,7 @@
         <a href="#contact" class="nav-link">Contact</a>
         <a href="../workshops" target="_blank" class="btn btn-primary btn-sm">Workshops</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -46,8 +46,8 @@
     <!-- PARTNERSHIP BENEFITS -->
     <section class="partner-benefits">
       <div class="container">
-        <h2 class="demo-title" style="text-align:center;">Ways to Partner</h2>
-        <p class="demo-subtitle">Explore the different ways you can work with Craft Hub Toronto.</p>
+        <h2 class="partner-section-title">Ways to Partner</h2>
+        <p class="partner-section-intro">Choose a starting point and we’ll shape the details together around your space, group, and goals.</p>
         <div class="partner-benefits-grid">
 
           <div class="partner-benefit">
@@ -55,7 +55,7 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
             <h3>Co-Host Workshops</h3>
-            <p>Partner with us to host joint carving sessions and reach new craft-loving audiences.</p>
+            <p>Co-host a public session, share audiences, and create a welcoming introduction to woodcarving for your community.</p>
           </div>
 
           <div class="partner-benefit">
@@ -63,7 +63,7 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01M9 13h.01M9 17h.01"/></svg>
             </div>
             <h3>Venue Partners</h3>
-            <p>Provide a welcoming space for our intimate workshop groups of 6–8 participants.</p>
+            <p>We work with community spaces and local venues to find a comfortable setup for small, hands-on groups.</p>
           </div>
 
           <div class="partner-benefit">
@@ -71,10 +71,32 @@
               <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
             <h3>Team Building</h3>
-            <p>Book private carving sessions for your team — a creative, hands-on group experience.</p>
+            <p>Give colleagues a screen-free shared activity. We can discuss group size, timing, and a format that suits your team.</p>
+          </div>
+
+          <div class="partner-benefit">
+            <div class="partner-benefit-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14Z"/></svg>
+            </div>
+            <h3>Makers &amp; Suppliers</h3>
+            <p>Connect with us about materials, tools, local craft, or a collaboration that supports hands-on making.</p>
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <section class="partner-next-steps">
+      <div class="container partner-next-steps-inner">
+        <div>
+          <p class="partner-step-label">How to get started</p>
+          <h2>Let’s find the right fit.</h2>
+        </div>
+        <ol class="partner-steps">
+          <li><span>01</span><p>Tell us a little about your organization, venue, or idea.</p></li>
+          <li><span>02</span><p>We’ll follow up to discuss the format, timing, and practical details.</p></li>
+          <li><span>03</span><p>Once the plan is set, we’ll coordinate the next steps together.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -87,7 +109,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           Email Us About Partnerships
         </a>
-        <p style="margin-top:18px;font-size:14px;color:rgba(255,255,255,0.6);">crafthubtoronto@gmail.com</p>
+        <p class="partner-email-address">crafthubtoronto@gmail.com</p>
       </div>
     </section>
 
@@ -128,6 +150,6 @@
     </div>
     <p class="footer-copy">&copy; 2026 Craft Hub Toronto. All rights reserved.</p>
   </footer>
-  <script src="script.js"></script>
+  <script src="../script.js"></script>
 </body>
 </html>

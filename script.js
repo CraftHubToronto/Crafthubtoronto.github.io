@@ -2,6 +2,8 @@ const slides = Array.from(document.querySelectorAll('.slideshow-slide'));
 const dots = Array.from(document.querySelectorAll('.dot'));
 const prevButton = document.getElementById('prev');
 const nextButton = document.getElementById('next');
+const hamburgerButton = document.getElementById('hamburger');
+const navLinks = document.getElementById('nav-links');
 
 let currentSlideIndex = 0;
 
@@ -40,3 +42,17 @@ dots.forEach((dot) => {
 });
 
 showSlide(0);
+
+hamburgerButton?.addEventListener('click', () => {
+  const isOpen = hamburgerButton.classList.toggle('open');
+  navLinks?.classList.toggle('open', isOpen);
+  hamburgerButton.setAttribute('aria-expanded', String(isOpen));
+});
+
+navLinks?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    hamburgerButton?.classList.remove('open');
+    hamburgerButton?.setAttribute('aria-expanded', 'false');
+  });
+});
